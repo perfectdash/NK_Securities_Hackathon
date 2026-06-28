@@ -1,0 +1,8 @@
+numpy
+pyyaml
+pandas
+seaborn
+matplotlib
+scikit-learn
+catboost
+tensorflow

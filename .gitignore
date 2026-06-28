@@ -1,0 +1,31 @@
+# Large Data Files
+**/Data/*.parquet
+**/Data/*.zip
+**/Data/*.csv
+
+# Huge Pre-trained Models
+**/Models/*.json
+**/Models/*.h5
+**/Models/*.pkl
+**/Models/*.joblib
+
+# Jupyter & Python cache
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local output files
+**/Output/*
+!**/Output/.gitkeep
+
+# IDE configuration
+.idea/
+.vscode/
+.vs/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp

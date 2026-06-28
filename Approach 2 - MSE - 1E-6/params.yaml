@@ -1,0 +1,7 @@
+# Replace with Files paths : 
+test_file: "Data/test_data.parquet"
+sample_submission_file: "Data/sample_submission.csv"
+
+
+# Replace with Output Directories :
+output_dir: "Output/"

@@ -1,0 +1,18 @@
+# Replace with Files paths : 
+train_file: "Data/train_data.parquet"
+test_file: "Data/test_data.parquet"
+sample_submission_file: "Data/sample_submission.csv"
+
+
+# Replace with Output Directories :
+output_dir: "Output/"
+
+
+# Models : 
+models:
+  model1: "Models/catboost_model_1.json"
+  model2: "Models/catboost_model_2.json"
+  model3: "Models/catboost_model_3.json"
+  model4: "Models/catboost_model_4.json"
+  model5: "Models/catboost_model_5.json"
+  model6: "Models/catboost_model_6.json"
